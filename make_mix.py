@@ -3,7 +3,7 @@ import numpy as np
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 SR = 44100
-LEAD, GAP, END = 0.5, 0.7, 6.5
+LEAD, GAP, END = 0.5, 0.7, 4.0
 
 SEGS = [
     ("01", "scene-01", "My reflection caught up last night. We move at exactly the same time now. That should be normal. It is not."),
@@ -18,6 +18,7 @@ SEGS = [
     ("10", "scene-07", "Then the mirror fogged over. From the inside."),
     ("11", "scene-08", "He wrote two words backwards, so I could read them. My turn."),
     ("12", "scene-10", "The counter says minus one. Tomorrow, I follow him."),
+    ("13", "scene-10", "Follow, if you want to see what he does next."),
 ]
 
 def dur(p):

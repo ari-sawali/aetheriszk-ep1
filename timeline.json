@@ -1,8 +1,8 @@
 {
  "lead": 0.5,
  "gap": 0.7,
- "end": 6.5,
- "total": 55.242,
+ "end": 4.0,
+ "total": 55.532,
  "segments": [
   {
    "vo": "01",
@@ -99,6 +99,14 @@
    "start": 45.723,
    "dur": 3.019,
    "end": 48.742
+  },
+  {
+   "vo": "13",
+   "img": "scene-10",
+   "text": "Follow, if you want to see what he does next.",
+   "start": 49.442,
+   "dur": 2.09,
+   "end": 51.532
   }
  ]
 }

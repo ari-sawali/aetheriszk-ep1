@@ -6,7 +6,8 @@ bounds=[0.0]+[s["start"]-GAP/2 for s in SEGS[1:]]+[TOTAL]
 # counter beats: (seg_index, offset, duration, label)
 beats=[(0,0.0,5.0,"LAG 0.0s"),(3,1.6,2.6,"LAG -0.5s"),(5,1.4,2.8,"LAG -1.0s"),(11,1.2,5.2,"LAG -1.0s")]
 rule_seg=6
-end_start=SEGS[-1]["end"]+0.3
+end_start=SEGS[11]["end"]+0.3
+follow_start=SEGS[12]["start"]
 
 css="""*{margin:0;padding:0;box-sizing:border-box}
 html,body{width:1080px;height:1920px;overflow:hidden;background:#000;font-family:"DejaVu Sans",Arial,sans-serif}
@@ -27,6 +28,11 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#000;font-family
 #endcard .ep{color:#ff2a2a;font-size:52px;font-weight:800;letter-spacing:.42em;margin-bottom:34px}
 #endtitle{color:#fff;font-size:104px;font-weight:800;line-height:1.12;text-shadow:0 6px 30px #000}
 #endcard .brand{color:#ff2a2a;font-size:46px;font-weight:800;letter-spacing:.5em;margin-top:52px}
+#hook{left:56px;right:56px;top:1470px;z-index:64;background:rgba(0,0,0,.78);border-left:14px solid #ff2a2a;padding:34px 40px;text-align:center;opacity:0}
+#hook .h1{color:#fff;font-size:88px;font-weight:800;line-height:1.08;letter-spacing:.02em;text-shadow:0 4px 18px #000}
+#hook .h1 span{color:#ff2a2a}
+#endcard .follow{margin-top:64px;background:#ff2a2a;color:#fff;font-size:64px;font-weight:800;letter-spacing:.08em;padding:28px 52px;border-radius:999px;text-shadow:0 2px 8px rgba(0,0,0,.45);box-shadow:0 10px 36px rgba(255,42,42,.45);opacity:0}
+#endcard .daily{color:#fff;font-size:42px;font-weight:800;letter-spacing:.30em;margin-top:38px;text-shadow:0 3px 14px #000;opacity:0}
 #dip{inset:0;z-index:50;background:#000;opacity:0;pointer-events:none}
 #flash{inset:0;z-index:51;background:#7a0000;opacity:0;pointer-events:none}"""
 
@@ -59,7 +65,8 @@ rs=SEGS[rule_seg]
 out.append(f'<div id="rulecard" class="clip" data-start="{rs["start"]+0.4:.3f}" data-duration="{rs["dur"]+0.5:.3f}" data-track-index="5"><div class="r1">RULE 2</div><div class="r2">Never answer when it speaks first.</div></div>')
 mt=SEGS[10]
 out.append(f'<div id="myturn" class="clip" data-start="{mt["start"]+2.3:.3f}" data-duration="{mt["dur"]+1.2:.3f}" data-track-index="5">MY TURN</div>')
-out.append(f'<div id="endcard" class="clip" data-start="{end_start:.3f}" data-duration="{TOTAL-end_start:.3f}" data-track-index="6"><div class="ep">EPISODE 2</div><div id="endtitle">ONE SECOND<br/>AHEAD</div><div class="brand">AETHERISZK</div></div>')
+out.append(f'<div id="hook" class="clip" data-start="0" data-duration="2.600" data-track-index="6"><div class="h1">MY REFLECTION<br/><span>CAUGHT UP</span></div></div>')
+out.append(f'<div id="endcard" class="clip" data-start="{end_start:.3f}" data-duration="{TOTAL-end_start:.3f}" data-track-index="6"><div class="ep">EPISODE 2</div><div id="endtitle">ONE SECOND<br/>AHEAD</div><div class="follow" id="followcta">FOLLOW FOR EPISODE 2</div><div class="daily" id="dailyline">AETHERISZK — NEW EPISODE EVERY DAY</div></div>')
 out.append(f'<audio id="mix" src="mix.wav" data-start="0" data-duration="{TOTAL:.3f}" data-track-index="7" data-volume="1"></audio>')
 out.append('</div><script>')
 out.append('window.__timelines = window.__timelines || {};')
@@ -90,6 +97,11 @@ out.append(f'tl.to("#dip",{{opacity:0,duration:0.5,ease:"power2.out"}},{dip_t+0.
 flash_t=SEGS[11]["start"]+1.2
 out.append(f'tl.fromTo("#flash",{{opacity:0}},{{opacity:0.55,duration:0.08}},{flash_t:.3f});')
 out.append(f'tl.to("#flash",{{opacity:0,duration:0.45,ease:"power2.out"}},{flash_t+0.08:.3f});')
+out.append('tl.fromTo("#hook",{opacity:0,y:44,scale:0.96},{opacity:1,y:0,scale:1,duration:0.38,ease:"power3.out"},0.05);')
+out.append('tl.to("#hook",{opacity:0,y:-24,duration:0.35,ease:"power2.in"},2.25);')
+out.append(f'tl.fromTo("#followcta",{{opacity:0,scale:0.88}},{{opacity:1,scale:1,duration:0.45,ease:"back.out(1.8)"}},{follow_start:.3f});')
+out.append(f'tl.fromTo("#dailyline",{{opacity:0,y:18}},{{opacity:1,y:0,duration:0.5,ease:"power2.out"}},{follow_start+0.35:.3f});')
+out.append(f'tl.to("#followcta",{{scale:1.06,duration:0.55,ease:"sine.inOut",yoyo:true,repeat:3}},{follow_start+0.55:.3f});')
 out.append('tl.fromTo("#watermark",{opacity:0},{opacity:0.92,duration:0.8},0.1);')
 out.append('window.__timelines["main"] = tl;')
 out.append('tl.seek(0);')

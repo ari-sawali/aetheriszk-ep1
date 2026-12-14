@@ -21,9 +21,14 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#000;font-family
 #endcard .ep{color:#ff2a2a;font-size:52px;font-weight:800;letter-spacing:.42em;margin-bottom:34px}
 #endtitle{color:#fff;font-size:104px;font-weight:800;line-height:1.12;text-shadow:0 6px 30px #000}
 #endcard .brand{color:#ff2a2a;font-size:46px;font-weight:800;letter-spacing:.5em;margin-top:52px}
+#hook{left:56px;right:56px;top:1470px;z-index:64;background:rgba(0,0,0,.78);border-left:14px solid #ff2a2a;padding:34px 40px;text-align:center;opacity:0}
+#hook .h1{color:#fff;font-size:88px;font-weight:800;line-height:1.08;letter-spacing:.02em;text-shadow:0 4px 18px #000}
+#hook .h1 span{color:#ff2a2a}
+#endcard .follow{margin-top:64px;background:#ff2a2a;color:#fff;font-size:64px;font-weight:800;letter-spacing:.08em;padding:28px 52px;border-radius:999px;text-shadow:0 2px 8px rgba(0,0,0,.45);box-shadow:0 10px 36px rgba(255,42,42,.45);opacity:0}
+#endcard .daily{color:#fff;font-size:42px;font-weight:800;letter-spacing:.30em;margin-top:38px;text-shadow:0 3px 14px #000;opacity:0}
 #dip{inset:0;z-index:50;background:#000;opacity:0;pointer-events:none}
 #flash{inset:0;z-index:51;background:#7a0000;opacity:0;pointer-events:none}</style></head><body>
-<div id="root" data-composition-id="main" data-start="0" data-duration="55.242" data-width="1080" data-height="1920" data-fps="30">
+<div id="root" data-composition-id="main" data-start="0" data-duration="55.532" data-width="1080" data-height="1920" data-fps="30">
 <div id="scene0" class="clip scene" data-start="0.000" data-duration="7.770" data-track-index="0" style="z-index:10"><img src="assets/scene-01.jpg" alt=""/></div>
 <div id="scene1" class="clip scene" data-start="7.770" data-duration="5.390" data-track-index="0" style="z-index:11"><img src="assets/scene-01.jpg" alt=""/></div>
 <div id="scene2" class="clip scene" data-start="13.160" data-duration="3.533" data-track-index="0" style="z-index:12"><img src="assets/scene-02.jpg" alt=""/></div>
@@ -35,12 +40,13 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#000;font-family
 <div id="scene8" class="clip scene" data-start="33.057" data-duration="4.461" data-track-index="0" style="z-index:18"><img src="assets/scene-06.jpg" alt=""/></div>
 <div id="scene9" class="clip scene" data-start="37.518" data-duration="3.533" data-track-index="0" style="z-index:19"><img src="assets/scene-07.jpg" alt=""/></div>
 <div id="scene10" class="clip scene" data-start="41.051" data-duration="4.322" data-track-index="0" style="z-index:20"><img src="assets/scene-08.jpg" alt=""/></div>
-<div id="scene11" class="clip scene" data-start="45.373" data-duration="9.869" data-track-index="0" style="z-index:21"><img src="assets/scene-10.jpg" alt=""/></div>
-<div id="vignette" class="clip" data-start="0" data-duration="55.242" data-track-index="1"></div>
-<div id="grain" class="clip" data-start="0" data-duration="55.242" data-track-index="1"></div>
-<div id="dip" class="clip" data-start="0" data-duration="55.242" data-track-index="2"></div>
-<div id="flash" class="clip" data-start="0" data-duration="55.242" data-track-index="2"></div>
-<div id="watermark" class="clip" data-start="0" data-duration="55.242" data-track-index="4">AETHERISZK</div>
+<div id="scene11" class="clip scene" data-start="45.373" data-duration="3.719" data-track-index="0" style="z-index:21"><img src="assets/scene-10.jpg" alt=""/></div>
+<div id="scene12" class="clip scene" data-start="49.092" data-duration="6.440" data-track-index="0" style="z-index:22"><img src="assets/scene-10.jpg" alt=""/></div>
+<div id="vignette" class="clip" data-start="0" data-duration="55.532" data-track-index="1"></div>
+<div id="grain" class="clip" data-start="0" data-duration="55.532" data-track-index="1"></div>
+<div id="dip" class="clip" data-start="0" data-duration="55.532" data-track-index="2"></div>
+<div id="flash" class="clip" data-start="0" data-duration="55.532" data-track-index="2"></div>
+<div id="watermark" class="clip" data-start="0" data-duration="55.532" data-track-index="4">AETHERISZK</div>
 <div id="cnt0" class="clip counter" data-start="0.500" data-duration="5.000" data-track-index="4">LAG 0.0s</div>
 <div id="cnt1" class="clip counter" data-start="18.643" data-duration="2.600" data-track-index="4">LAG -0.5s</div>
 <div id="cnt2" class="clip counter" data-start="25.091" data-duration="2.800" data-track-index="4">LAG -1.0s</div>
@@ -57,10 +63,12 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#000;font-family
 <div id="sub9" class="clip sub" data-start="37.868" data-duration="3.183" data-track-index="3"><span id="w9_0">Then</span> <span id="w9_1">the</span> <span id="w9_2">mirror</span> <span id="w9_3">fogged</span> <span id="w9_4">over.</span> <span id="w9_5">From</span> <span id="w9_6">the</span> <span id="w9_7">inside.</span></div>
 <div id="sub10" class="clip sub" data-start="41.401" data-duration="3.972" data-track-index="3"><span id="w10_0">He</span> <span id="w10_1">wrote</span> <span id="w10_2">two</span> <span id="w10_3">words</span> <span id="w10_4">backwards,</span> <span id="w10_5">so</span> <span id="w10_6">I</span> <span id="w10_7">could</span> <span id="w10_8">read</span> <span id="w10_9">them.</span> <span id="w10_10">My</span> <span id="w10_11">turn.</span></div>
 <div id="sub11" class="clip sub" data-start="45.723" data-duration="3.369" data-track-index="3"><span id="w11_0">The</span> <span id="w11_1">counter</span> <span id="w11_2">says</span> <span id="w11_3">minus</span> <span id="w11_4">one.</span> <span id="w11_5">Tomorrow,</span> <span id="w11_6">I</span> <span id="w11_7">follow</span> <span id="w11_8">him.</span></div>
+<div id="sub12" class="clip sub" data-start="49.442" data-duration="2.440" data-track-index="3"><span id="w12_0">Follow,</span> <span id="w12_1">if</span> <span id="w12_2">you</span> <span id="w12_3">want</span> <span id="w12_4">to</span> <span id="w12_5">see</span> <span id="w12_6">what</span> <span id="w12_7">he</span> <span id="w12_8">does</span> <span id="w12_9">next.</span></div>
 <div id="rulecard" class="clip" data-start="27.809" data-duration="2.915" data-track-index="5"><div class="r1">RULE 2</div><div class="r2">Never answer when it speaks first.</div></div>
 <div id="myturn" class="clip" data-start="43.701" data-duration="4.822" data-track-index="5">MY TURN</div>
-<div id="endcard" class="clip" data-start="49.042" data-duration="6.200" data-track-index="6"><div class="ep">EPISODE 2</div><div id="endtitle">ONE SECOND<br/>AHEAD</div><div class="brand">AETHERISZK</div></div>
-<audio id="mix" src="mix.wav" data-start="0" data-duration="55.242" data-track-index="7" data-volume="1"></audio>
+<div id="hook" class="clip" data-start="0" data-duration="2.600" data-track-index="6"><div class="h1">MY REFLECTION<br/><span>CAUGHT UP</span></div></div>
+<div id="endcard" class="clip" data-start="49.042" data-duration="6.490" data-track-index="6"><div class="ep">EPISODE 2</div><div id="endtitle">ONE SECOND<br/>AHEAD</div><div class="follow" id="followcta">FOLLOW FOR EPISODE 2</div><div class="daily" id="dailyline">AETHERISZK — NEW EPISODE EVERY DAY</div></div>
+<audio id="mix" src="mix.wav" data-start="0" data-duration="55.532" data-track-index="7" data-volume="1"></audio>
 </div><script>
 window.__timelines = window.__timelines || {};
 const tl = gsap.timeline({paused:true});
@@ -85,8 +93,10 @@ tl.fromTo("#scene9 img",{scale:1.16,x:16,y:-10},{scale:1.07,x:0,y:10,duration:3.
 tl.fromTo("#scene9",{opacity:0},{opacity:1,duration:0.45,ease:"power2.inOut"},37.518);
 tl.fromTo("#scene10 img",{scale:1.07,x:-14,y:8},{scale:1.17,x:14,y:-18,duration:4.322,ease:"none"},41.051);
 tl.fromTo("#scene10",{opacity:0},{opacity:1,duration:0.45,ease:"power2.inOut"},41.051);
-tl.fromTo("#scene11 img",{scale:1.18,x:0,y:-22},{scale:1.08,x:0,y:0,duration:9.869,ease:"none"},45.373);
+tl.fromTo("#scene11 img",{scale:1.18,x:0,y:-22},{scale:1.08,x:0,y:0,duration:3.719,ease:"none"},45.373);
 tl.fromTo("#scene11",{opacity:0},{opacity:1,duration:0.45,ease:"power2.inOut"},45.373);
+tl.fromTo("#scene12 img",{scale:1.08,x:0,y:0},{scale:1.18,x:-18,y:-24,duration:6.440,ease:"none"},49.092);
+tl.fromTo("#scene12",{opacity:0},{opacity:1,duration:0.45,ease:"power2.inOut"},49.092);
 tl.set("#w0_0",{color:"#ff2a2a"},0.500);
 tl.set("#w0_1",{color:"#ff2a2a"},0.715);
 tl.set("#w0_2",{color:"#ff2a2a"},1.358);
@@ -218,6 +228,16 @@ tl.set("#w11_5",{color:"#ff2a2a"},47.356);
 tl.set("#w11_6",{color:"#ff2a2a"},47.901);
 tl.set("#w11_7",{color:"#ff2a2a"},48.049);
 tl.set("#w11_8",{color:"#ff2a2a"},48.445);
+tl.set("#w12_0",{color:"#ff2a2a"},49.442);
+tl.set("#w12_1",{color:"#ff2a2a"},49.778);
+tl.set("#w12_2",{color:"#ff2a2a"},49.927);
+tl.set("#w12_3",{color:"#ff2a2a"},50.114);
+tl.set("#w12_4",{color:"#ff2a2a"},50.338);
+tl.set("#w12_5",{color:"#ff2a2a"},50.487);
+tl.set("#w12_6",{color:"#ff2a2a"},50.674);
+tl.set("#w12_7",{color:"#ff2a2a"},50.898);
+tl.set("#w12_8",{color:"#ff2a2a"},51.047);
+tl.set("#w12_9",{color:"#ff2a2a"},51.271);
 tl.fromTo("#cnt0",{opacity:0,scale:1.25},{opacity:1,scale:1,duration:0.18,ease:"power3.out"},0.500);
 tl.fromTo("#cnt1",{opacity:0,scale:1.25},{opacity:1,scale:1,duration:0.18,ease:"power3.out"},18.643);
 tl.fromTo("#cnt2",{opacity:0,scale:1.25},{opacity:1,scale:1,duration:0.18,ease:"power3.out"},25.091);
@@ -333,6 +353,7 @@ tl.set("#grain",{x:-8,y:1},53.50);
 tl.set("#grain",{x:-3,y:6},54.00);
 tl.set("#grain",{x:11,y:-4},54.50);
 tl.set("#grain",{x:5,y:-9},55.00);
+tl.set("#grain",{x:-5,y:7},55.50);
 tl.fromTo("#rulecard",{opacity:0,scale:0.92},{opacity:1,scale:1,duration:0.4,ease:"power3.out"},27.809);
 tl.to("#rulecard",{opacity:0,duration:0.35,ease:"power2.in"},30.374);
 tl.fromTo("#myturn",{opacity:0},{opacity:0.92,duration:0.5,ease:"power2.out"},43.701);
@@ -343,6 +364,11 @@ tl.fromTo("#dip",{opacity:0},{opacity:0.85,duration:0.22,ease:"power2.in"},43.60
 tl.to("#dip",{opacity:0,duration:0.5,ease:"power2.out"},43.881);
 tl.fromTo("#flash",{opacity:0},{opacity:0.55,duration:0.08},46.923);
 tl.to("#flash",{opacity:0,duration:0.45,ease:"power2.out"},47.003);
+tl.fromTo("#hook",{opacity:0,y:44,scale:0.96},{opacity:1,y:0,scale:1,duration:0.38,ease:"power3.out"},0.05);
+tl.to("#hook",{opacity:0,y:-24,duration:0.35,ease:"power2.in"},2.25);
+tl.fromTo("#followcta",{opacity:0,scale:0.88},{opacity:1,scale:1,duration:0.45,ease:"back.out(1.8)"},49.442);
+tl.fromTo("#dailyline",{opacity:0,y:18},{opacity:1,y:0,duration:0.5,ease:"power2.out"},49.792);
+tl.to("#followcta",{scale:1.06,duration:0.55,ease:"sine.inOut",yoyo:true,repeat:3},49.992);
 tl.fromTo("#watermark",{opacity:0},{opacity:0.92,duration:0.8},0.1);
 window.__timelines["main"] = tl;
 tl.seek(0);

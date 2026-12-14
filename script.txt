@@ -2,6 +2,8 @@ AETHERISZK — EPISODE 1: ZERO SECONDS (original, 1 minute)
 Premise: My reflection caught up. Now it is leading me by one second.
 Rule 2: Never answer when it speaks first.
 Teaser: EPISODE 2 — ONE SECOND AHEAD
+Hook overlay (0-2.6s, lower third): MY REFLECTION / CAUGHT UP
+Follow ending (visual, end card): FOLLOW FOR EPISODE 2 / AETHERISZK — NEW EPISODE EVERY DAY
 Caption question: If your reflection moved one second before you, would you follow it or stop moving?
 
 SCRIPT (ElevenLabs Brian, English):
@@ -17,3 +19,4 @@ SCRIPT (ElevenLabs Brian, English):
 10. Then the mirror fogged over. From the inside.
 11. He wrote two words backwards, so I could read them. My turn.
 12. The counter says minus one. Tomorrow, I follow him.
+13. Follow, if you want to see what he does next.
