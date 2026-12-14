@@ -1,0 +1,2 @@
+# Aetheriszk — Episode 1: ZERO SECONDS
+Original ~1-minute animated mystery episode, continuing the approved reflection prologue. AI-illustrated still scenes (assets/), HyperFrames HTML/GSAP composition (index.html: Ken Burns pan, karaoke subtitles, red lag counter 0.0 to -1.0, Rule 2 card, MY TURN overlay), narration mix in mix.wav. Render final via GitHub Actions (workflow_dispatch), HyperFrames CLI pinned 0.10.42, workers 2.
